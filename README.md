@@ -1,3 +1,6 @@
+> **Depot perime (decembre 2026).** Ce depot n'est plus maintenu et ne sert plus a construire le service.
+> La source active vit desormais dans un depot prive. Ce depot est archive en lecture seule.
+
 # voice-calibration
 
 MVP local partagé pour calibrer les voix ElevenLabs à partir d’un corpus
